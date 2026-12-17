@@ -44,3 +44,7 @@ Open `.cueatlas-lab/index.html`. The four cited seconds are separate from the ti
 ## Try a tool request
 
 Suppose a different recording has an unreadable scale. The [request example](../skills/cueatlas/references/tools.md) shows how to describe the missing capability, scope, data transfer, fallback and verification. The host presents the request. A local record grants no access.
+
+## Rebuild the bilingual web demo
+
+Run `python examples/build_demo.py` from the repository root. This regenerates [the static page](../docs/index.html) from the bundled sample only. It includes a hand-written Chinese version of the six example notes. The original captions and the English notes remain available. The regular export never translates your library automatically.
