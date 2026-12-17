@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src data: blob: file:; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>CueAtlas · Video library</title>
+  <style>/*CUEATLAS_STYLE*/</style>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <div class="wordmark">
+        <svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true">
+          <rect width="36" height="36" rx="10" fill="#10253C"/>
+          <circle cx="23.6" cy="11" r="6.1" fill="#ff8b4c"/>
+          <path d="M5 26 14 12 22 24 27 18 33 28H5Z" fill="#f8e8c0"/>
+          <path d="M13 19v9l8-4.5z" fill="#10253C"/>
+        </svg>
+        CueAtlas
+      </div>
+      <div class="bar-right">
+        <span class="status"><i></i><span id="mode"></span></span>
+        <button type="button" id="language" class="plain">中文</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <aside>
+      <div class="between"><h1 id="heading">Library</h1><span id="count" aria-live="polite"></span></div>
+      <div class="search">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/>
+        </svg>
+        <input type="search" id="q" autocomplete="off" aria-label="Search">
+        <kbd>/</kbd>
+      </div>
+      <div class="filters">
+        <select id="type" aria-label="Type"></select>
+        <select id="topic" aria-label="Tag"></select>
+        <select id="source" aria-label="Source"></select>
+        <select id="speaker" aria-label="Speaker"></select>
+      </div>
+      <div class="between caption"><span id="results">Notes</span><button id="reset" class="plain">Reset</button></div>
+      <nav id="list" aria-label="Notes"></nav>
+    </aside>
+    <article id="detail" tabindex="-1"></article>
+  </main>
+  <noscript>Enable JavaScript to browse this offline file, or open notes.md instead.</noscript>
+  <script id="library" type="application/json"><!--CUEATLAS_DATA--></script>
+  <script>/*CUEATLAS_SCRIPT*/</script>
+</body>
+</html>
