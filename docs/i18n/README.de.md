@@ -9,7 +9,7 @@
 <h3 align="center">Finde die Antwort und spiele die entscheidende Szene noch einmal ab.</h3>
 
 <p align="center">
-  <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html"><strong>▶ Offline-Demo herunterladen</strong></a> &nbsp;·&nbsp; <a href="../../examples/notes.md">Beispielnotizen lesen</a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/cueatlas-skill.zip">Skill ZIP</a> &nbsp;·&nbsp; <a href="../../skills/cueatlas/references/commands.md">Befehlsübersicht</a> &nbsp;·&nbsp; <a href="../../LICENSE">MIT</a>
+  <a href="https://saerdodus.github.io/cueatlas/"><strong>▶ Live-Demo öffnen</strong></a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html">HTML herunterladen</a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/cueatlas-skill.zip">Skill ZIP</a> &nbsp;·&nbsp; <a href="../../examples/notes.md">Beispielnotizen</a> &nbsp;·&nbsp; <a href="../../skills/cueatlas/references/commands.md">Befehle</a> &nbsp;·&nbsp; <a href="../../LICENSE">MIT</a>
 </p>
 
 CueAtlas macht aus Tutorials, Vorträgen und Aufnahmen eine lokal durchsuchbare Wissensdatenbank. Spiele die zitierte Stelle direkt aus einer Notiz ab und folge den Verweisen zu einer zweiten Quelle, einem fehlgeschlagenen Test oder einer Korrektur.
@@ -19,9 +19,9 @@ CueAtlas macht aus Tutorials, Vorträgen und Aufnahmen eine lokal durchsuchbare 
 
 ## Warum läuft die Markierung über 100 % hinaus?
 
-Öffne die heruntergeladene HTML-Datei im Browser und wähle **Play 00:04–00:08**. Bei `00:06.125` steht die orangefarbene Markierung bei **110,0 %**, die türkise bei **92,5 %**. Der ganze Film dauert 12 Sekunden.
+Öffne die Online-Demo oder lade die HTML-Datei herunter und öffne sie im Browser. Wähle **Play 00:04–00:08**. Bei `00:06.125` steht die orangefarbene Markierung bei **110,0 %**, die türkise bei **92,5 %**. Der ganze Film dauert 12 Sekunden.
 
-[![CueAtlas mit zwei Bewegungskurven, einem viersekündigen Ausschnitt und den Belegen für eine Notiz](../../docs/assets/library.jpg)](https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html)
+[![CueAtlas mit zwei Bewegungskurven, einem viersekündigen Ausschnitt und den Belegen für eine Notiz](../../docs/assets/library.jpg)](https://saerdodus.github.io/cueatlas/)
 
 Folge dem Link von `overshoot` zu `back-test`. Der Test an 1.001 Messpunkten zeigt, dass die erste Kurve die Grenze überschreitet. Unter `cubic-test` besteht eine andere Kurve denselben Test. Eine Designkritik erklärt, warum für ein Zierelement andere Grenzen gelten als für einen Fortschrittsbalken.
 
@@ -64,6 +64,8 @@ python cue.py export
 ```
 
 `ingest` registriert die Datei. Die erste Suche erstellt den Untertitelindex. Der Skill oder eine Person prüft die relevanten Szenen und schreibt die Notizen. Untertitel, verarbeitetes Audio, Zitate und tatsächlich geprüfte Abschnitte werden getrennt erfasst.
+
+[Schreibe deine erste Notiz zum Beispielfilm →](../../examples/README.md#write-your-own-note)
 
 ## Was passiert, wenn ein Werkzeug fehlt?
 

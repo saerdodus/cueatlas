@@ -9,7 +9,7 @@
 <h3 align="center">답을 찾았다면, 근거가 된 장면을 바로 재생하세요.</h3>
 
 <p align="center">
-  <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html"><strong>▶ 오프라인 데모 다운로드</strong></a> &nbsp;·&nbsp; <a href="../../examples/notes.md">예시 노트 보기</a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/cueatlas-skill.zip">Skill ZIP</a> &nbsp;·&nbsp; <a href="../../skills/cueatlas/references/commands.md">명령어 안내</a> &nbsp;·&nbsp; <a href="../../LICENSE">MIT</a>
+  <a href="https://saerdodus.github.io/cueatlas/"><strong>▶ 온라인 데모</strong></a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html">HTML 다운로드</a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/cueatlas-skill.zip">Skill ZIP</a> &nbsp;·&nbsp; <a href="../../examples/notes.md">예시 노트</a> &nbsp;·&nbsp; <a href="../../skills/cueatlas/references/commands.md">명령어 안내</a> &nbsp;·&nbsp; <a href="../../LICENSE">MIT</a>
 </p>
 
 CueAtlas는 튜토리얼, 강의, 화면 녹화를 검색 가능한 로컬 지식 베이스로 정리합니다. 노트에서 근거가 된 구간을 재생하고 다른 발표자의 견해, 실패한 실험, 이후의 정정 내용까지 따라갈 수 있습니다.
@@ -19,9 +19,9 @@ CueAtlas는 튜토리얼, 강의, 화면 녹화를 검색 가능한 로컬 지�
 
 ## 표시가 왜 100%를 넘어갔을까요?
 
-다운로드한 HTML 파일을 브라우저에서 열고 **Play 00:04–00:08**을 누르세요. `00:06.125` 시점에 주황색 표시는 **110.0%**, 청록색 표시는 **92.5%**입니다. 영상 전체 길이는 12초입니다.
+온라인 데모를 열거나 HTML 파일을 다운로드해 브라우저에서 여세요. **Play 00:04–00:08**을 누르세요. `00:06.125` 시점에 주황색 표시는 **110.0%**, 청록색 표시는 **92.5%**입니다. 영상 전체 길이는 12초입니다.
 
-[![두 가지 움직임 곡선과 4초 재생 구간, 노트의 근거를 보여 주는 CueAtlas 화면](../../docs/assets/library.jpg)](https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html)
+[![두 가지 움직임 곡선과 4초 재생 구간, 노트의 근거를 보여 주는 CueAtlas 화면](../../docs/assets/library.jpg)](https://saerdodus.github.io/cueatlas/)
 
 `overshoot`에서 `back-test`로 이동하면 1,001개 지점을 검사한 결과 첫 번째 곡선이 상한을 넘었음을 확인할 수 있습니다. `cubic-test`에서는 다른 곡선으로 같은 검사를 통과합니다. 별도의 디자인 리뷰에서는 장식용 애니메이션과 진행률 표시줄에 서로 다른 조건을 적용하는 이유를 설명합니다.
 
@@ -64,6 +64,8 @@ python cue.py export
 ```
 
 `ingest`는 파일을 등록하고 첫 검색 시 제공된 자막을 색인합니다. 스킬이나 검토자가 해당 구간을 시청하고 노트를 작성합니다. 자막이 있는 구간, 음성 인식 처리 구간, 인용 구간, 실제 검토한 구간은 따로 기록합니다.
+
+[예시 영상으로 첫 노트 작성하기 →](../../examples/README.md#write-your-own-note)
 
 ## 필요한 도구가 없을 때
 

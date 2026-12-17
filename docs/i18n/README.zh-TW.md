@@ -9,7 +9,7 @@
 <h3 align="center">找到答案，回放支持這個結論的那幾秒。</h3>
 
 <p align="center">
-  <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html"><strong>▶ 下載離線示範</strong></a> &nbsp;·&nbsp; <a href="../../examples/notes.md">閱讀範例筆記</a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/cueatlas-skill.zip">Skill ZIP</a> &nbsp;·&nbsp; <a href="../../skills/cueatlas/references/commands.md">指令手冊</a> &nbsp;·&nbsp; <a href="../../LICENSE">MIT</a>
+  <a href="https://saerdodus.github.io/cueatlas/?lang=zh"><strong>▶ 線上體驗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html">下載離線版</a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/cueatlas-skill.zip">Skill ZIP</a> &nbsp;·&nbsp; <a href="../../examples/notes.md">範例筆記</a> &nbsp;·&nbsp; <a href="../../skills/cueatlas/references/commands.md">指令手冊</a> &nbsp;·&nbsp; <a href="../../LICENSE">MIT</a>
 </p>
 
 CueAtlas 將教學影片、演講與螢幕錄影整理成可搜尋的本機知識庫。從一則筆記就能回到原始片段，也能沿著連結查看其他講者的觀點、失敗紀錄與後續修正。
@@ -19,9 +19,9 @@ CueAtlas 將教學影片、演講與螢幕錄影整理成可搜尋的本機知�
 
 ## 進度條為什麼會超過 100%？
 
-用瀏覽器開啟下載的 HTML 檔，按下 **播放 00:04–00:08**。在 `00:06.125` 這一格，橘色標記已達 **110.0%**，藍綠色標記才到 **92.5%**。整段影片只有 12 秒。
+開啟線上示範，或用瀏覽器開啟下載的 HTML 檔。按下 **播放 00:04–00:08**。在 `00:06.125` 這一格，橘色標記已達 **110.0%**，藍綠色標記才到 **92.5%**。整段影片只有 12 秒。
 
-[![CueAtlas 閱讀器顯示兩條運動曲線、四秒回放與筆記引用的證據](../../docs/assets/library.jpg)](https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html)
+[![CueAtlas 閱讀器顯示兩條運動曲線、四秒回放與筆記引用的證據](../../docs/assets/library.jpg)](https://saerdodus.github.io/cueatlas/?lang=zh)
 
 從 `overshoot` 前往 `back-test`，可看到第一條曲線在 1,001 個取樣點的測試中超出上限。再開啟 `cubic-test`，換一條曲線便通過相同的測試。另一份設計講評說明了裝飾動畫與進度指示器各有什麼限制。
 
@@ -64,6 +64,8 @@ python cue.py export --lang zh
 ```
 
 `ingest` 會登錄檔案，第一次搜尋時再為已有的字幕建立索引。接著由 Skill 或審閱者觀看相關片段並撰寫筆記。系統會分開記錄字幕涵蓋範圍、語音辨識進度、引用區段與實際看過的區段。
+
+[用範例影片撰寫第一則筆記 →](../../examples/README.md#write-your-own-note)
 
 ## 缺少工具時，Skill 會主動提出申請
 

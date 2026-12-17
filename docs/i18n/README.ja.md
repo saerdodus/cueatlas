@@ -9,7 +9,7 @@
 <h3 align="center">答えを見つけたら、根拠になった数秒を再生。</h3>
 
 <p align="center">
-  <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html"><strong>▶ オフラインデモをダウンロード</strong></a> &nbsp;·&nbsp; <a href="../../examples/notes.md">ノートの見本</a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/cueatlas-skill.zip">Skill ZIP</a> &nbsp;·&nbsp; <a href="../../skills/cueatlas/references/commands.md">コマンド一覧</a> &nbsp;·&nbsp; <a href="../../LICENSE">MIT</a>
+  <a href="https://saerdodus.github.io/cueatlas/"><strong>▶ デモを開く</strong></a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html">HTML を保存</a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/cueatlas-skill.zip">Skill ZIP</a> &nbsp;·&nbsp; <a href="../../examples/notes.md">ノートの見本</a> &nbsp;·&nbsp; <a href="../../skills/cueatlas/references/commands.md">コマンド一覧</a> &nbsp;·&nbsp; <a href="../../LICENSE">MIT</a>
 </p>
 
 CueAtlas はチュートリアルや講義、画面録画を検索できるローカルの知識ベースにまとめます。ノートから該当箇所を再生し、別の講師の見解や失敗した実験、後から加わった訂正もたどれます。
@@ -19,9 +19,9 @@ CueAtlas はチュートリアルや講義、画面録画を検索できるロ�
 
 ## なぜマーカーは 100% を超えたのか？
 
-ダウンロードした HTML をブラウザーで開き、**Play 00:04–00:08** を押してください。`00:06.125` でオレンジのマーカーは **110.0%**、青緑は **92.5%** を示します。動画全体はわずか 12 秒です。
+オンラインデモを開くか、HTML をダウンロードしてブラウザーで開きます。**Play 00:04–00:08** を押してください。`00:06.125` でオレンジのマーカーは **110.0%**、青緑は **92.5%** を示します。動画全体はわずか 12 秒です。
 
-[![2 本の曲線と 4 秒間の再生範囲、ノートの根拠が並ぶ CueAtlas の画面](../../docs/assets/library.jpg)](https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html)
+[![2 本の曲線と 4 秒間の再生範囲、ノートの根拠が並ぶ CueAtlas の画面](../../docs/assets/library.jpg)](https://saerdodus.github.io/cueatlas/)
 
 `overshoot` から `back-test` に進むと、1,001 点を調べたテストで最初の曲線が上限を超えたことがわかります。`cubic-test` では別の曲線が同じテストに合格します。デザイン講評では、装飾と進捗バーで条件が異なる理由を説明しています。
 
@@ -64,6 +64,8 @@ python cue.py export
 ```
 
 `ingest` はファイルを登録し、最初の検索時に字幕の索引を作ります。該当する映像を確認してノートを書くのはスキルまたはレビュー担当者です。字幕、音声認識、引用、実際に確認した範囲は別々に記録されます。
+
+[サンプル動画で最初のノートを書く →](../../examples/README.md#write-your-own-note)
 
 ## 必要なツールがないとき
 

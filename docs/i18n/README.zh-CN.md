@@ -9,7 +9,7 @@
 <h3 align="center">搜到答案，点回原片，看清它是怎么得出来的。</h3>
 
 <p align="center">
-  <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html"><strong>▶ 下载离线演示</strong></a> &nbsp;·&nbsp; <a href="../../examples/notes.md">查看示例笔记</a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/cueatlas-skill.zip">Skill ZIP</a> &nbsp;·&nbsp; <a href="../../skills/cueatlas/references/commands.md">命令手册</a> &nbsp;·&nbsp; <a href="../../LICENSE">MIT</a>
+  <a href="https://saerdodus.github.io/cueatlas/?lang=zh"><strong>▶ 在线体验</strong></a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html">下载离线版</a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/cueatlas-skill.zip">Skill ZIP</a> &nbsp;·&nbsp; <a href="../../examples/notes.md">示例笔记</a> &nbsp;·&nbsp; <a href="../../skills/cueatlas/references/commands.md">命令手册</a> &nbsp;·&nbsp; <a href="../../LICENSE">MIT</a>
 </p>
 
 CueAtlas 把课程、讲座和录屏整理成可搜索的本地知识库。打开一条结论就能回放对应片段，还能顺着链接找到另一位讲者的看法、失败记录和后续更正。
@@ -19,9 +19,9 @@ CueAtlas 把课程、讲座和录屏整理成可搜索的本地知识库。打�
 
 ## 为什么进度条会冲过 100%？
 
-下载 HTML 文件，用浏览器打开，点击 **播放 00:04–00:08**。在 `00:06.125` 这一帧，橙色标记已经到了 **110.0%**，青绿色标记才到 **92.5%**。整段演示只有 12 秒。
+打开在线演示，或下载 HTML 文件后用浏览器打开。点击 **播放 00:04–00:08**。在 `00:06.125` 这一帧，橙色标记已经到了 **110.0%**，青绿色标记才到 **92.5%**。整段演示只有 12 秒。
 
-[![CueAtlas 阅读器中并排展示两条运动曲线、四秒回放和笔记证据](../../docs/assets/library.jpg)](https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html)
+[![CueAtlas 阅读器中并排展示两条运动曲线、四秒回放和笔记证据](../../docs/assets/library.jpg)](https://saerdodus.github.io/cueatlas/?lang=zh)
 
 从 `overshoot` 点进 `back-test`，可以看到第一条曲线在 1,001 个采样点的测试中越过了上限。再看 `cubic-test`，换一条曲线就通过了同一项测试。另一份设计点评解释了为什么装饰动画可以有回弹，而进度指示器要守住边界。
 
@@ -64,6 +64,8 @@ python cue.py export --lang zh
 ```
 
 `ingest` 负责登记文件，首次检索时会为已有字幕建立索引。接下来由 Skill 或人工审阅者观看相关片段并撰写笔记。字幕覆盖、语音识别进度、引用区间和实际看过的区间分别统计。
+
+[跟着样片写下第一条笔记 →](../../examples/README.md#write-your-own-note)
 
 ## 缺少工具时，Skill 会主动申请
 

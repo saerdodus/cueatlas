@@ -9,7 +9,7 @@
 <h3 align="center">Encuentra la respuesta y reproduce el momento que la demuestra.</h3>
 
 <p align="center">
-  <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html"><strong>▶ Descargar la demo sin conexión</strong></a> &nbsp;·&nbsp; <a href="../../examples/notes.md">Ver las notas de ejemplo</a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/cueatlas-skill.zip">Skill ZIP</a> &nbsp;·&nbsp; <a href="../../skills/cueatlas/references/commands.md">Guía de comandos</a> &nbsp;·&nbsp; <a href="../../LICENSE">MIT</a>
+  <a href="https://saerdodus.github.io/cueatlas/"><strong>▶ Probar la demo</strong></a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html">Descargar HTML</a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/cueatlas-skill.zip">Skill ZIP</a> &nbsp;·&nbsp; <a href="../../examples/notes.md">Ver notas</a> &nbsp;·&nbsp; <a href="../../skills/cueatlas/references/commands.md">Comandos</a> &nbsp;·&nbsp; <a href="../../LICENSE">MIT</a>
 </p>
 
 CueAtlas convierte tutoriales, clases y grabaciones en una base de conocimiento local con buscador. Abre el fragmento citado en una nota y sigue los enlaces hasta otra fuente, una prueba fallida o una corrección.
@@ -19,9 +19,9 @@ CueAtlas convierte tutoriales, clases y grabaciones en una base de conocimiento 
 
 ## ¿Por qué superó el marcador el 100 %?
 
-Abre el HTML descargado en el navegador y pulsa **Play 00:04–00:08**. En `00:06.125` el marcador naranja indica **110,0 %** y el verde azulado **92,5 %**. El vídeo completo dura 12 segundos.
+Abre la demo en línea o descarga el HTML y ábrelo en el navegador. Pulsa **Play 00:04–00:08**. En `00:06.125` el marcador naranja indica **110,0 %** y el verde azulado **92,5 %**. El vídeo completo dura 12 segundos.
 
-[![Lector de CueAtlas con dos curvas de movimiento, un fragmento de cuatro segundos y las fuentes de la nota](../../docs/assets/library.jpg)](https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html)
+[![Lector de CueAtlas con dos curvas de movimiento, un fragmento de cuatro segundos y las fuentes de la nota](../../docs/assets/library.jpg)](https://saerdodus.github.io/cueatlas/)
 
 Sigue el enlace de `overshoot` a `back-test`. La primera curva rebasa el límite en una prueba de 1001 puntos. En `cubic-test` otra curva supera la misma prueba. La crítica de diseño explica por qué un adorno animado y una barra de progreso tienen restricciones distintas.
 
@@ -64,6 +64,8 @@ python cue.py export
 ```
 
 `ingest` registra el archivo y los subtítulos se indexan en la primera búsqueda. La skill o una persona revisa los fragmentos y escribe las notas. El programa distingue entre subtítulos disponibles, audio procesado, intervalos citados y partes revisadas.
+
+[Escribe tu primera nota con el vídeo de ejemplo →](../../examples/README.md#write-your-own-note)
 
 ## ¿Qué ocurre si falta una herramienta?
 

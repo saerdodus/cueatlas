@@ -9,7 +9,7 @@
 <h3 align="center">Найдите ответ и пересмотрите фрагмент, который его подтверждает.</h3>
 
 <p align="center">
-  <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html"><strong>▶ Скачать автономную демоверсию</strong></a> &nbsp;·&nbsp; <a href="../../examples/notes.md">Примеры заметок</a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/cueatlas-skill.zip">Skill ZIP</a> &nbsp;·&nbsp; <a href="../../skills/cueatlas/references/commands.md">Справочник команд</a> &nbsp;·&nbsp; <a href="../../LICENSE">MIT</a>
+  <a href="https://saerdodus.github.io/cueatlas/"><strong>▶ Открыть демо</strong></a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html">Скачать HTML</a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/cueatlas-skill.zip">Skill ZIP</a> &nbsp;·&nbsp; <a href="../../examples/notes.md">Заметки</a> &nbsp;·&nbsp; <a href="../../skills/cueatlas/references/commands.md">Команды</a> &nbsp;·&nbsp; <a href="../../LICENSE">MIT</a>
 </p>
 
 CueAtlas превращает уроки, лекции и записи экрана в локальную базу знаний с поиском. Из заметки можно воспроизвести нужный фрагмент, перейти к другому источнику, изучить неудачный опыт или найти исправление.
@@ -19,9 +19,9 @@ CueAtlas превращает уроки, лекции и записи экра�
 
 ## Почему индикатор вышел за пределы 100 %?
 
-Откройте скачанный HTML-файл в браузере и нажмите **Play 00:04–00:08**. На отметке `00:06.125` оранжевый индикатор показывает **110,0 %**, а бирюзовый — **92,5 %**. Всё видео длится 12 секунд.
+Откройте демоверсию онлайн или скачайте HTML-файл и откройте его в браузере. Нажмите **Play 00:04–00:08**. На отметке `00:06.125` оранжевый индикатор показывает **110,0 %**, а бирюзовый — **92,5 %**. Всё видео длится 12 секунд.
 
-[![Интерфейс CueAtlas с двумя кривыми движения, четырёхсекундным фрагментом и источниками заметки](../../docs/assets/library.jpg)](https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html)
+[![Интерфейс CueAtlas с двумя кривыми движения, четырёхсекундным фрагментом и источниками заметки](../../docs/assets/library.jpg)](https://saerdodus.github.io/cueatlas/)
 
 Перейдите из `overshoot` в `back-test`. Проверка в 1 001 точке показывает, что первая кривая выходит за границу. В `cubic-test` другая кривая проходит ту же проверку. В отдельном разборе дизайна объясняют, почему требования к декоративной анимации и полосе прогресса различаются.
 
@@ -64,6 +64,8 @@ python cue.py export
 ```
 
 `ingest` регистрирует файл. При первом поиске создаётся индекс субтитров. Навык или человек просматривает нужные фрагменты и пишет заметки. Программа ведёт отдельный учёт субтитров, обработанного звука, цитат и просмотренных интервалов.
+
+[Создайте первую заметку по видео из примера →](../../examples/README.md#write-your-own-note)
 
 ## Что произойдёт, если не хватает инструмента?
 
