@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cueatlas"
+version = "1.0.0"
+description = "A local video knowledge base with replayable, timecoded evidence"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "saerdodus"}]
+dependencies = []
+
+[project.optional-dependencies]
+pdf = ["pypdf>=5"]
+asr = ["faster-whisper>=1.1"]
+visual = ["rapidocr>=3.7,<4", "onnxruntime>=1.18", "pypdfium2>=4.30", "Pillow>=10.4", "pypdf>=5"]
+
+[project.scripts]
+cueatlas = "cueatlas.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/saerdodus/cueatlas"
+Issues = "https://github.com/saerdodus/cueatlas/issues"
+
+[tool.setuptools]
+package-dir = {"" = "skills/cueatlas/scripts"}
+packages = ["cueatlas"]
+
+[tool.setuptools.package-data]
+cueatlas = ["viewer.html", "viewer.css", "viewer.js", "sample/*"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B", "SIM"]
