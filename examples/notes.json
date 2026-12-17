@@ -1,0 +1,222 @@
+{
+  "schema": 1,
+  "sources": {
+    "critique": {
+      "id": "critique",
+      "title": "Design critique",
+      "by": "Inez Ruiz",
+      "version": null,
+      "series": "Design lab",
+      "recorded": null,
+      "sha256": "5bd086ea5d20185dcbcbe6691dfaf1d907b5d047866ac450aac9cf65a8274d37",
+      "kind": "transcript",
+      "duration": 9.8,
+      "duration_basis": "last cue",
+      "pages": null,
+      "tags": [
+        "interaction"
+      ]
+    },
+    "measurements": {
+      "id": "measurements",
+      "title": "Curve measurements",
+      "by": "Lab",
+      "version": "1.0",
+      "series": null,
+      "recorded": null,
+      "sha256": "8f44847a3cd917478f06f869aa07989c4b17aafbc1f683ff27aa70a8fafcf13b",
+      "kind": "document",
+      "duration": null,
+      "duration_basis": null,
+      "pages": null,
+      "tags": [
+        "measurement"
+      ]
+    },
+    "motion": {
+      "id": "motion",
+      "title": "Motion Studies",
+      "by": "Mira Chen",
+      "version": null,
+      "series": "Design lab",
+      "recorded": null,
+      "sha256": "440b27fb227498c3e364d70ab9e949d6535cbd6b189db44b439249452ebf6d9b",
+      "kind": "video",
+      "duration": 12.0,
+      "duration_basis": "declared",
+      "pages": null,
+      "tags": [
+        "animation"
+      ]
+    }
+  },
+  "notes": [
+    {
+      "kind": "lesson",
+      "basis": "visual",
+      "scope": "The two tracks in Motion Studies.",
+      "id": "timing",
+      "title": "Equal durations can feel different",
+      "text": "At 00:01 the orange marker has covered 52.8% of the track. The linear marker has covered 22.2%. Both arrive at the same time.",
+      "tags": [
+        "timing",
+        "easing"
+      ],
+      "primary": "timing",
+      "aliases": [
+        "缓动"
+      ],
+      "evidence": [
+        {
+          "source": "motion",
+          "start": 0,
+          "end": 4,
+          "frames": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "basis": "visual",
+      "scope": "The two tracks in Motion Studies.",
+      "id": "overshoot",
+      "title": "Why did the marker pass 100%?",
+      "text": "At 00:06.125, back ease-out reads 110.0% and cubic ease-out reads 92.5%. The orange marker crosses the guide, then returns to the endpoint.",
+      "tags": [
+        "overshoot",
+        "easing"
+      ],
+      "primary": "overshoot",
+      "aliases": [
+        "过冲",
+        "回弹"
+      ],
+      "evidence": [
+        {
+          "source": "motion",
+          "start": 4,
+          "end": 8,
+          "frames": [
+            6.125
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "basis": "visual",
+      "scope": "The two tracks in Motion Studies.",
+      "id": "bounded",
+      "title": "Keep the indicator on its track",
+      "text": "In the last scene the orange track uses cubic ease-out. Its marker stays inside the guide while the green marker travels beyond it.",
+      "tags": [
+        "easing",
+        "progress"
+      ],
+      "related": [
+        "overshoot"
+      ],
+      "relation": "compares",
+      "evidence": [
+        {
+          "source": "motion",
+          "start": 8,
+          "end": 12,
+          "frames": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "context",
+      "kind": "lesson",
+      "basis": "caption",
+      "title": "When is extra travel useful?",
+      "text": "Inez welcomes extra motion in a decorative marker and rules it out for a progress indicator. The purpose of the component changes the recommendation.",
+      "scope": "A design critique available only as timed text.",
+      "tags": [
+        "progress",
+        "overshoot"
+      ],
+      "related": [
+        "overshoot"
+      ],
+      "relation": "qualifies",
+      "evidence": [
+        {
+          "source": "critique",
+          "start": 0,
+          "end": 4.6
+        },
+        {
+          "source": "critique",
+          "start": 4.6,
+          "end": 9.8
+        }
+      ]
+    },
+    {
+      "scope": "A simulated progress indicator with a hard upper bound.",
+      "environment": "Python, normalized time in [0, 1], 1,001 samples.",
+      "expected": "No sample should exceed 1.0.",
+      "limits": "A discrete numerical test cannot establish how an animation feels.",
+      "tags": [
+        "overshoot",
+        "progress"
+      ],
+      "id": "back-test",
+      "kind": "failure",
+      "title": "Back easing breaks the limit",
+      "text": "The peak is 1.1000 at t = 0.580.",
+      "steps": [
+        "Set k = 1.70158.",
+        "Sample 1 + (k+1)(t-1)³ + k(t-1)² every 0.001."
+      ],
+      "related": [
+        "overshoot",
+        "context"
+      ],
+      "relation": "supports",
+      "result": "failed",
+      "evidence": [
+        {
+          "source": "measurements",
+          "locator": "back.peak"
+        }
+      ]
+    },
+    {
+      "scope": "A simulated progress indicator with a hard upper bound.",
+      "environment": "Python, normalized time in [0, 1], 1,001 samples.",
+      "expected": "No sample should exceed 1.0.",
+      "limits": "A discrete numerical test cannot establish how an animation feels.",
+      "tags": [
+        "overshoot",
+        "progress"
+      ],
+      "id": "cubic-test",
+      "kind": "experiment",
+      "title": "Cubic easing passes the retest",
+      "text": "The maximum is 1.0. No sampled position moves backward.",
+      "steps": [
+        "Keep the same sample times.",
+        "Evaluate 1 − (1 − t)³ at each point."
+      ],
+      "related": [
+        "back-test",
+        "bounded"
+      ],
+      "relation": "retests",
+      "result": "passed",
+      "evidence": [
+        {
+          "source": "measurements",
+          "locator": "cubic.peak and cubic.monotone"
+        }
+      ]
+    }
+  ]
+}
