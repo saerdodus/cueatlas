@@ -1,0 +1,4 @@
+interface:
+  display_name: "CueAtlas"
+  short_description: "Build searchable video notes with timestamped evidence"
+  default_prompt: "Use $cueatlas to turn my recordings into a searchable local library with timecoded evidence, open questions and links back to the source."
