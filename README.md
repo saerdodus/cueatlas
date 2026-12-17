@@ -9,7 +9,7 @@
 <h3 align="center">Find the answer. Replay the moment that proves it.</h3>
 
 <p align="center">
-  <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html"><strong>▶ Download the offline demo</strong></a> &nbsp;·&nbsp; <a href="examples/notes.md">Read the sample notes</a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/cueatlas-skill.zip">Skill ZIP</a> &nbsp;·&nbsp; <a href="skills/cueatlas/references/commands.md">Command reference</a> &nbsp;·&nbsp; <a href="LICENSE">MIT</a>
+  <a href="https://saerdodus.github.io/cueatlas/"><strong>▶ Try the live demo</strong></a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html">Download HTML</a> &nbsp;·&nbsp; <a href="https://github.com/saerdodus/cueatlas/releases/latest/download/cueatlas-skill.zip">Skill ZIP</a> &nbsp;·&nbsp; <a href="examples/notes.md">Sample notes</a> &nbsp;·&nbsp; <a href="skills/cueatlas/references/commands.md">CLI guide</a> &nbsp;·&nbsp; <a href="LICENSE">MIT</a>
 </p>
 
 CueAtlas turns tutorials, lectures and recordings into a searchable local knowledge base. Ask a question, open the cited clip, then follow the links to a second source, a failed test or a correction.
@@ -19,9 +19,9 @@ CueAtlas turns tutorials, lectures and recordings into a searchable local knowle
 
 ## Why did the marker pass 100%?
 
-Open the downloaded HTML file in your browser. Select **Play 00:04–00:08**. At `00:06.125`, the orange marker reads **110.0%** and the teal one **92.5%**. The whole clip lasts 12 seconds.
+Open the live demo or download the HTML file and open it in a browser. Select **Play 00:04–00:08**. At `00:06.125`, the orange marker reads **110.0%** and the teal one **92.5%**. The whole clip lasts 12 seconds.
 
-[![CueAtlas reader showing two motion curves, a four-second clip and the evidence behind a note](docs/assets/library.jpg)](https://github.com/saerdodus/cueatlas/releases/latest/download/CueAtlas-demo.html)
+[![CueAtlas reader showing two motion curves, a four-second clip and the evidence behind a note](docs/assets/library.jpg)](https://saerdodus.github.io/cueatlas/)
 
 Follow `overshoot` to `back-test`. The first curve breaks the limit in a 1,001-point test. Open `cubic-test` to see the same test pass with a different curve. The separate critique explains why a decorative flourish and a progress bar have different constraints.
 
@@ -64,6 +64,8 @@ python cue.py export
 ```
 
 `ingest` registers the file and indexes supplied captions on the next search. The skill or a human reviewer watches the relevant passages and writes the notes. The CLI keeps caption coverage, processed audio, citations and reviewed intervals separate.
+
+[Write your first note with the included clip →](examples/README.md#write-your-own-note)
 
 ## What happens when a tool is missing?
 

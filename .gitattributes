@@ -3,3 +3,4 @@
 *.png binary
 *.webp binary
 *.jpg binary
+docs/index.html linguist-generated=true
